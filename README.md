@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,995 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
+- **Stars**: 5,993 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 44 | 2 | 0 | 1 | 78 |
-| last60d | 2026-09-29 | 1 | 65 | 2 | 0 | 1 | 144 |
-| 90d | 2026-08-30 | 1 | 77 | 2 | 0 | 1 | 156 |
-| last180d | 2026-06-01 | 1 | 141 | 2 | 30 | 1 | 250 |
-| 360d | 2025-12-03 | 1 | 223 | 2 | 38 | 1 | 513 |
-| last720d | 2024-12-08 | 1 | 241 | 2 | 41 | 1 | 538 |
+| 30d | 2026-10-30 | 1 | 44 | 2 | 0 | 1 | 0 |
+| last60d | 2026-09-30 | 1 | 65 | 2 | 0 | 1 | 0 |
+| 90d | 2026-08-31 | 1 | 74 | 2 | 0 | 1 | 0 |
+| last180d | 2026-06-02 | 1 | 141 | 2 | 30 | 1 | 0 |
+| 360d | 2025-12-04 | 1 | 223 | 2 | 38 | 1 | 0 |
+| last720d | 2024-12-09 | 1 | 241 | 2 | 41 | 1 | 538 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:15:54Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:08:36Z._
