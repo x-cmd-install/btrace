@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Production-safe dynamic tracing and diagnostics for Java applications—attach to live JVMs with no restart or recompilation.
+Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.
 
 [![x-cmd/install — btrace Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/btrace.svg?lang=zh)](https://x-cmd.com/install/btrace)
 
@@ -14,14 +14,14 @@ x install btrace
 
 ## 代码洞察
 
-合计: **120,162** 行代码（覆盖前 5 种语言、共 **1176** 个文件）。
+合计: **120,685** 行代码（覆盖前 5 种语言、共 **1180** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Java | 108,900 | 34,817 | 15,658 | 1076 |
-| Python | 5,248 | 93 | 938 | 32 |
+| Java | 109,015 | 34,881 | 15,679 | 1078 |
+| Python | 5,614 | 104 | 979 | 33 |
 | Groovy | 2,527 | 607 | 238 | 7 |
-| Sh | 1,842 | 460 | 311 | 22 |
+| Sh | 1,884 | 474 | 317 | 23 |
 | Yaml | 775 | 34 | 2 | 39 |
 
 ## OpenSSF Scorecard 评分
@@ -37,32 +37,33 @@ x install btrace
 ## 源代码
 
 - **上游仓库**: <https://github.com/btraceio/btrace>
+- **官网**: <https://btrace.io/btrace/>
 - **许可证**: Apache-2.0
 
 ## 发布
 
 - **最新版本**: `v3.0.0-RC1` (2024-11-09)
-- **最近提交**: 2026-11-28
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 5,993 · **Fork**: 955 · **开放 issue**: 475 · **贡献者**: 27
+- **Star**: 5,994 · **Fork**: 955 · **开放 issue**: 475 · **贡献者**: 27
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 443 · **开放 PR**: 2 · **已关闭 issue**: 473 · **开放 issue**: 2 · **提交数**: 2096
+- **发布数**: 34 · **已合并 PR**: 456 · **开放 PR**: 0 · **已关闭 issue**: 473 · **开放 issue**: 2 · **提交数**: 2107
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 44 | 2 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 1 | 65 | 2 | 0 | 1 | 0 |
-| 90d | 2026-08-31 | 1 | 74 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-02 | 1 | 141 | 2 | 30 | 1 | 0 |
-| 360d | 2025-12-04 | 1 | 223 | 2 | 38 | 1 | 0 |
-| last720d | 2024-12-09 | 1 | 241 | 2 | 41 | 1 | 538 |
+| 30d | 2026-10-31 | 1 | 57 | 0 | 0 | 1 | 41 |
+| last60d | 2026-10-01 | 1 | 78 | 0 | 0 | 1 | 149 |
+| 90d | 2026-09-01 | 1 | 87 | 0 | 0 | 1 | 163 |
+| last180d | 2026-06-03 | 1 | 154 | 0 | 30 | 1 | 256 |
+| 360d | 2025-12-05 | 1 | 236 | 0 | 38 | 1 | 524 |
+| last720d | 2024-12-10 | 1 | 254 | 0 | 41 | 1 | 549 |
 
 ## Release 资产
 
@@ -81,4 +82,4 @@ btrace 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:08:36Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:53:11Z._

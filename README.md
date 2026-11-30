@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Production-safe dynamic tracing and diagnostics for Java applications—attach to live JVMs with no restart or recompilation.
+Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.
 
 [![x-cmd/install — btrace Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/btrace.svg)](https://x-cmd.com/install/btrace)
 
@@ -14,14 +14,14 @@ x install btrace
 
 ## Code insight
 
-Total: **120,162** lines of code across **1176** files in the top 5 languages.
+Total: **120,685** lines of code across **1180** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 108,900 | 34,817 | 15,658 | 1076 |
-| Python | 5,248 | 93 | 938 | 32 |
+| Java | 109,015 | 34,881 | 15,679 | 1078 |
+| Python | 5,614 | 104 | 979 | 33 |
 | Groovy | 2,527 | 607 | 238 | 7 |
-| Sh | 1,842 | 460 | 311 | 22 |
+| Sh | 1,884 | 474 | 317 | 23 |
 | Yaml | 775 | 34 | 2 | 39 |
 
 ## OpenSSF Scorecard
@@ -37,32 +37,33 @@ Lowest-scoring checks:
 ## Source
 
 - **Upstream**: <https://github.com/btraceio/btrace>
+- **Homepage**: <https://btrace.io/btrace/>
 - **License**: Apache-2.0
 
 ## Release
 
 - **Latest**: `v3.0.0-RC1` (2024-11-09)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 5,993 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
+- **Stars**: 5,994 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 443 · **Open PRs**: 2 · **Closed issues**: 473 · **Open issues**: 2 · **Commits**: 2096
+- **Releases**: 34 · **Merged PRs**: 456 · **Open PRs**: 0 · **Closed issues**: 473 · **Open issues**: 2 · **Commits**: 2107
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 44 | 2 | 0 | 1 | 0 |
-| last60d | 2026-09-30 | 1 | 65 | 2 | 0 | 1 | 0 |
-| 90d | 2026-08-31 | 1 | 74 | 2 | 0 | 1 | 0 |
-| last180d | 2026-06-02 | 1 | 141 | 2 | 30 | 1 | 0 |
-| 360d | 2025-12-04 | 1 | 223 | 2 | 38 | 1 | 0 |
-| last720d | 2024-12-09 | 1 | 241 | 2 | 41 | 1 | 538 |
+| 30d | 2026-10-31 | 1 | 57 | 0 | 0 | 1 | 41 |
+| last60d | 2026-10-01 | 1 | 78 | 0 | 0 | 1 | 149 |
+| 90d | 2026-09-01 | 1 | 87 | 0 | 0 | 1 | 163 |
+| last180d | 2026-06-03 | 1 | 154 | 0 | 30 | 1 | 256 |
+| 360d | 2025-12-05 | 1 | 236 | 0 | 38 | 1 | 524 |
+| last720d | 2024-12-10 | 1 | 254 | 0 | 41 | 1 | 549 |
 
 ## Release assets
 
@@ -81,4 +82,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:08:36Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:53:10Z._
