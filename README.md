@@ -14,12 +14,12 @@ x install btrace
 
 ## Code insight
 
-Total: **120,842** lines of code across **1181** files in the top 5 languages.
+Total: **120,946** lines of code across **1183** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 109,066 | 34,895 | 15,684 | 1079 |
-| Python | 5,614 | 104 | 979 | 33 |
+| Python | 5,718 | 107 | 1,006 | 35 |
 | Groovy | 2,527 | 607 | 238 | 7 |
 | Sh | 1,990 | 487 | 327 | 23 |
 | Yaml | 775 | 34 | 2 | 39 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,995 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
+- **Stars**: 5,996 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 457 · **Open PRs**: 1 · **Closed issues**: 473 · **Open issues**: 2 · **Commits**: 2108
+- **Releases**: 35 · **Merged PRs**: 460 · **Open PRs**: 0 · **Closed issues**: 473 · **Open issues**: 2 · **Commits**: 2111
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 56 | 1 | 0 | 1 | 42 |
-| last60d | 2026-10-02 | 2 | 77 | 1 | 0 | 1 | 150 |
-| 90d | 2026-09-02 | 2 | 88 | 1 | 0 | 1 | 164 |
-| last180d | 2026-06-04 | 2 | 155 | 1 | 30 | 1 | 257 |
-| 360d | 2025-12-06 | 2 | 237 | 1 | 38 | 1 | 525 |
-| last720d | 2024-12-11 | 2 | 255 | 1 | 41 | 1 | 550 |
+| 30d | 2026-11-02 | 2 | 56 | 0 | 0 | 1 | 45 |
+| last60d | 2026-10-03 | 2 | 80 | 0 | 0 | 1 | 153 |
+| 90d | 2026-09-03 | 2 | 91 | 0 | 0 | 1 | 167 |
+| last180d | 2026-06-05 | 2 | 158 | 0 | 30 | 1 | 260 |
+| 360d | 2025-12-07 | 2 | 240 | 0 | 38 | 1 | 528 |
+| last720d | 2024-12-12 | 2 | 258 | 0 | 41 | 1 | 553 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:34:18Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:20:04Z._
