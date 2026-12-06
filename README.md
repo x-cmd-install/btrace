@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 35 | 0 | 0 | 1 | 45 |
-| last60d | 2026-10-06 | 2 | 76 | 0 | 0 | 1 | 153 |
-| 90d | 2026-09-06 | 2 | 91 | 0 | 0 | 1 | 167 |
-| last180d | 2026-06-08 | 2 | 156 | 0 | 29 | 1 | 260 |
-| 360d | 2025-12-10 | 2 | 240 | 0 | 38 | 1 | 528 |
-| last720d | 2024-12-15 | 2 | 258 | 0 | 41 | 1 | 553 |
+| 30d | 2026-11-06 | 2 | 35 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 2 | 76 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 2 | 91 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-09 | 2 | 156 | 0 | 29 | 1 | 0 |
+| 360d | 2025-12-11 | 2 | 240 | 0 | 38 | 1 | 0 |
+| last720d | 2024-12-16 | 2 | 257 | 0 | 41 | 1 | 553 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:25:39Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:48:49Z._
