@@ -14,15 +14,15 @@ x install btrace
 
 ## Code insight
 
-Total: **120,946** lines of code across **1183** files in the top 5 languages.
+Total: **121,072** lines of code across **1185** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 109,066 | 34,895 | 15,684 | 1079 |
-| Python | 5,718 | 107 | 1,006 | 35 |
+| Java | 109,086 | 34,907 | 15,686 | 1079 |
+| Python | 5,811 | 109 | 1,022 | 36 |
 | Groovy | 2,527 | 607 | 238 | 7 |
 | Sh | 1,990 | 487 | 327 | 23 |
-| Yaml | 775 | 34 | 2 | 39 |
+| Yaml | 788 | 37 | 2 | 40 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.0.0-RC2` (2024-11-09)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-07
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 5,996 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
+- **Stars**: 5,995 · **Forks**: 955 · **Open issues**: 475 · **Contributors**: 27
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 460 · **Open PRs**: 0 · **Closed issues**: 473 · **Open issues**: 2 · **Commits**: 2111
+- **Releases**: 35 · **Merged PRs**: 464 · **Open PRs**: 1 · **Closed issues**: 473 · **Open issues**: 2 · **Commits**: 2115
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 35 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 2 | 76 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 2 | 91 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 2 | 156 | 0 | 29 | 1 | 0 |
-| 360d | 2025-12-11 | 2 | 240 | 0 | 38 | 1 | 0 |
-| last720d | 2024-12-16 | 2 | 257 | 0 | 41 | 1 | 553 |
+| 30d | 2026-11-08 | 2 | 39 | 1 | 0 | 1 | 49 |
+| last60d | 2026-10-09 | 2 | 80 | 1 | 0 | 1 | 154 |
+| 90d | 2026-09-09 | 2 | 95 | 1 | 0 | 1 | 171 |
+| last180d | 2026-06-11 | 2 | 160 | 1 | 29 | 1 | 259 |
+| 360d | 2025-12-13 | 2 | 239 | 1 | 38 | 1 | 491 |
+| last720d | 2024-12-18 | 2 | 260 | 1 | 41 | 1 | 557 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:48:49Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:11:25Z._
