@@ -42,36 +42,39 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.0.0-RC2` (2024-11-09)
-- **Last commit**: 2026-12-16
-- **Assets in release**: 3
+- **Latest**: `v3.0.0` (2026-12-17)
+- **Last commit**: 2026-12-17
+- **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 5,997 · **Forks**: 956 · **Open issues**: 476 · **Contributors**: 28
+- **Stars**: 5,998 · **Forks**: 956 · **Open issues**: 476 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 475 · **Open PRs**: 1 · **Closed issues**: 474 · **Open issues**: 2 · **Commits**: 2126
+- **Releases**: 36 · **Merged PRs**: 478 · **Open PRs**: 3 · **Closed issues**: 474 · **Open issues**: 2 · **Commits**: 2129
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 35 | 1 | 1 | 1 | 33 |
-| last60d | 2026-10-17 | 2 | 88 | 1 | 1 | 1 | 163 |
-| 90d | 2026-09-17 | 2 | 103 | 1 | 1 | 1 | 179 |
-| last180d | 2026-06-19 | 2 | 171 | 1 | 30 | 1 | 270 |
-| 360d | 2025-12-21 | 2 | 231 | 1 | 39 | 1 | 488 |
-| last720d | 2024-12-26 | 2 | 270 | 1 | 42 | 1 | 568 |
+| 30d | 2026-11-17 | 3 | 34 | 3 | 1 | 0 | 36 |
+| last60d | 2026-10-18 | 3 | 91 | 3 | 1 | 1 | 166 |
+| 90d | 2026-09-18 | 3 | 106 | 3 | 1 | 1 | 182 |
+| last180d | 2026-06-20 | 3 | 174 | 3 | 30 | 1 | 273 |
+| 360d | 2025-12-22 | 3 | 234 | 3 | 39 | 1 | 491 |
+| last720d | 2024-12-27 | 3 | 273 | 3 | 42 | 1 | 571 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [btrace-v2.2.6-bin.tar.gz](https://github.com/btraceio/btrace/releases/download/v2.2.6/btrace-v2.2.6-bin.tar.gz) | 3.0 MiB | `native/unknown` |
-| [btrace-v2.2.6-bin.zip](https://github.com/btraceio/btrace/releases/download/v2.2.6/btrace-v2.2.6-bin.zip) | 3.0 MiB | `other` |
-| [btrace-v2.2.6-sdkman-bin.zip](https://github.com/btraceio/btrace/releases/download/v2.2.6/btrace-v2.2.6-sdkman-bin.zip) | 3.0 MiB | `other` |
+| [btrace-3.0.0-1.noarch.rpm](https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-3.0.0-1.noarch.rpm) | 4.1 MiB | `other` |
+| [btrace-3.0.0.jar](https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-3.0.0.jar) | 4.1 MiB | `other` |
+| [btrace-v3.0.0-bin.tar.gz](https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-v3.0.0-bin.tar.gz) | 4.1 MiB | `native/unknown` |
+| [btrace-v3.0.0-bin.zip](https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-v3.0.0-bin.zip) | 4.1 MiB | `other` |
+| [btrace-v3.0.0-sdkman-bin.zip](https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-v3.0.0-sdkman-bin.zip) | 4.1 MiB | `other` |
+| [btrace_3.0.0-1_all.deb](https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace_3.0.0-1_all.deb) | 4.1 MiB | `other` |
 
 ## Improve this data
 
@@ -82,4 +85,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:48:20Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:08:54Z._
