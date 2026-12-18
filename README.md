@@ -14,11 +14,11 @@ x install btrace
 
 ## Code insight
 
-Total: **122,671** lines of code across **1200** files in the top 5 languages.
+Total: **122,674** lines of code across **1200** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 110,662 | 35,315 | 15,879 | 1094 |
+| Java | 110,665 | 35,317 | 15,879 | 1094 |
 | Python | 5,811 | 109 | 1,022 | 36 |
 | Groovy | 2,527 | 607 | 238 | 7 |
 | Sh | 1,990 | 487 | 327 | 23 |
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 478 · **Open PRs**: 3 · **Closed issues**: 474 · **Open issues**: 2 · **Commits**: 2129
+- **Releases**: 36 · **Merged PRs**: 481 · **Open PRs**: 1 · **Closed issues**: 474 · **Open issues**: 2 · **Commits**: 2132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 34 | 3 | 1 | 0 | 36 |
-| last60d | 2026-10-18 | 3 | 91 | 3 | 1 | 1 | 166 |
-| 90d | 2026-09-18 | 3 | 106 | 3 | 1 | 1 | 182 |
-| last180d | 2026-06-20 | 3 | 174 | 3 | 30 | 1 | 273 |
-| 360d | 2025-12-22 | 3 | 234 | 3 | 39 | 1 | 491 |
-| last720d | 2024-12-27 | 3 | 273 | 3 | 42 | 1 | 571 |
+| 30d | 2026-11-18 | 2 | 37 | 1 | 1 | 0 | 39 |
+| last60d | 2026-10-19 | 3 | 92 | 1 | 1 | 1 | 169 |
+| 90d | 2026-09-19 | 3 | 108 | 1 | 1 | 1 | 185 |
+| last180d | 2026-06-21 | 3 | 177 | 1 | 30 | 1 | 276 |
+| 360d | 2025-12-23 | 3 | 237 | 1 | 39 | 1 | 494 |
+| last720d | 2024-12-28 | 3 | 276 | 1 | 42 | 1 | 574 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:08:54Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:08:12Z._
