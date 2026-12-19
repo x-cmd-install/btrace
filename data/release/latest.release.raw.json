@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4291650,
       "digest": "sha256:599363eb522d7d0a12c9a7463ae11c3e91231603fefdfaa282ab722ae3aae2b3",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-17T09:00:49Z",
       "updated_at": "2026-12-17T09:00:50Z",
       "browser_download_url": "https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-3.0.0-1.noarch.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4351535,
       "digest": "sha256:0ca71f2a9406a89c05ff82a5fec8531e298fd0eac1e36cb2a164671a68e79312",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-17T09:00:49Z",
       "updated_at": "2026-12-17T09:00:51Z",
       "browser_download_url": "https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-3.0.0.jar"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4273477,
       "digest": "sha256:8ee079fa72f8d7af9209de72e19230ba2b851ac1d289834938eb211228c419e8",
-      "download_count": 5,
+      "download_count": 26,
       "created_at": "2026-12-17T09:00:49Z",
       "updated_at": "2026-12-17T09:00:50Z",
       "browser_download_url": "https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-v3.0.0-bin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4333421,
       "digest": "sha256:8ac282de5ff3d5b0ad05fe32de9dfbdddd84a3230e5b6fa35b4bbac19e648169",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-17T09:00:49Z",
       "updated_at": "2026-12-17T09:00:50Z",
       "browser_download_url": "https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-v3.0.0-bin.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4333421,
       "digest": "sha256:8ac282de5ff3d5b0ad05fe32de9dfbdddd84a3230e5b6fa35b4bbac19e648169",
-      "download_count": 21,
+      "download_count": 39,
       "created_at": "2026-12-17T09:00:49Z",
       "updated_at": "2026-12-17T09:00:50Z",
       "browser_download_url": "https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace-v3.0.0-sdkman-bin.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4276950,
       "digest": "sha256:b68f48a0ee060c3e1c8b398b8db82d06fd5cb32e53c2ab9b770c8187701e3f36",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-17T09:00:49Z",
       "updated_at": "2026-12-17T09:00:50Z",
       "browser_download_url": "https://github.com/btraceio/btrace/releases/download/v3.0.0/btrace_3.0.0-1_all.deb"
