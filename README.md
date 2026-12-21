@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.0.0` (2026-12-17)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 6
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 484 · **Open PRs**: 1 · **Closed issues**: 474 · **Open issues**: 2 · **Commits**: 2135
+- **Releases**: 36 · **Merged PRs**: 488 · **Open PRs**: 1 · **Closed issues**: 474 · **Open issues**: 2 · **Commits**: 2139
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 2 | 40 | 1 | 1 | 0 | 40 |
-| last60d | 2026-10-21 | 3 | 95 | 1 | 1 | 1 | 125 |
-| 90d | 2026-09-21 | 3 | 110 | 1 | 1 | 1 | 186 |
-| last180d | 2026-06-23 | 3 | 179 | 1 | 30 | 1 | 279 |
-| 360d | 2025-12-25 | 3 | 235 | 1 | 39 | 1 | 451 |
-| last720d | 2024-12-30 | 3 | 279 | 1 | 42 | 1 | 577 |
+| 30d | 2026-11-21 | 2 | 44 | 1 | 1 | 0 | 44 |
+| last60d | 2026-10-22 | 3 | 99 | 1 | 1 | 1 | 129 |
+| 90d | 2026-09-22 | 3 | 114 | 1 | 1 | 1 | 190 |
+| last180d | 2026-06-24 | 3 | 183 | 1 | 30 | 1 | 283 |
+| 360d | 2025-12-26 | 3 | 237 | 1 | 39 | 1 | 455 |
+| last720d | 2024-12-31 | 3 | 283 | 1 | 42 | 1 | 581 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:41:14Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:22:34Z._
