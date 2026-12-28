@@ -14,12 +14,12 @@ x install btrace
 
 ## Code insight
 
-Total: **140,126** lines of code across **1316** files in the top 5 languages.
+Total: **140,147** lines of code across **1316** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Java | 127,009 | 37,706 | 17,797 | 1199 |
-| Python | 6,935 | 121 | 1,149 | 45 |
+| Python | 6,956 | 121 | 1,151 | 45 |
 | Groovy | 2,432 | 622 | 235 | 7 |
 | Sh | 2,084 | 506 | 333 | 24 |
 | Yaml | 813 | 42 | 2 | 41 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.0.0` (2026-12-17)
-- **Last commit**: 2026-12-24
+- **Latest**: `v3.1.0-RC1` (2026-12-17)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 6
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 492 · **Open PRs**: 0 · **Closed issues**: 475 · **Open issues**: 1 · **Commits**: 2143
+- **Releases**: 37 · **Merged PRs**: 494 · **Open PRs**: 0 · **Closed issues**: 475 · **Open issues**: 1 · **Commits**: 2145
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 47 | 0 | 1 | 0 | 48 |
-| last60d | 2026-10-28 | 3 | 93 | 0 | 2 | 0 | 133 |
-| 90d | 2026-09-28 | 3 | 114 | 0 | 2 | 0 | 194 |
-| last180d | 2026-06-30 | 3 | 186 | 0 | 31 | 0 | 287 |
-| 360d | 2026-01-01 | 3 | 232 | 0 | 39 | 0 | 459 |
-| last720d | 2025-01-06 | 3 | 287 | 0 | 43 | 0 | 585 |
+| 30d | 2026-11-28 | 3 | 49 | 0 | 1 | 0 | 34 |
+| last60d | 2026-10-29 | 4 | 95 | 0 | 2 | 0 | 89 |
+| 90d | 2026-09-29 | 4 | 116 | 0 | 2 | 0 | 191 |
+| last180d | 2026-07-01 | 4 | 188 | 0 | 31 | 0 | 273 |
+| 360d | 2026-01-02 | 4 | 233 | 0 | 39 | 0 | 456 |
+| last720d | 2025-01-07 | 4 | 288 | 0 | 43 | 0 | 587 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:28:50Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:21:59Z._
