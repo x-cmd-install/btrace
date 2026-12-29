@@ -14,14 +14,14 @@ x install btrace
 
 ## Code insight
 
-Total: **140,147** lines of code across **1316** files in the top 5 languages.
+Total: **140,388** lines of code across **1318** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 127,009 | 37,706 | 17,797 | 1199 |
+| Java | 127,210 | 37,743 | 17,815 | 1200 |
 | Python | 6,956 | 121 | 1,151 | 45 |
 | Groovy | 2,432 | 622 | 235 | 7 |
-| Sh | 2,084 | 506 | 333 | 24 |
+| Sh | 2,124 | 509 | 340 | 25 |
 | Yaml | 813 | 42 | 2 | 41 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,001 · **Forks**: 959 · **Open issues**: 476 · **Contributors**: 29
+- **Stars**: 6,001 · **Forks**: 958 · **Open issues**: 476 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 494 · **Open PRs**: 0 · **Closed issues**: 475 · **Open issues**: 1 · **Commits**: 2145
+- **Releases**: 37 · **Merged PRs**: 495 · **Open PRs**: 0 · **Closed issues**: 475 · **Open issues**: 1 · **Commits**: 2146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 49 | 0 | 1 | 0 | 34 |
-| last60d | 2026-10-29 | 4 | 95 | 0 | 2 | 0 | 89 |
-| 90d | 2026-09-29 | 4 | 116 | 0 | 2 | 0 | 191 |
-| last180d | 2026-07-01 | 4 | 188 | 0 | 31 | 0 | 273 |
-| 360d | 2026-01-02 | 4 | 233 | 0 | 39 | 0 | 456 |
-| last720d | 2025-01-07 | 4 | 288 | 0 | 43 | 0 | 587 |
+| 30d | 2026-11-29 | 3 | 41 | 0 | 1 | 0 | 35 |
+| last60d | 2026-10-30 | 4 | 96 | 0 | 2 | 0 | 90 |
+| 90d | 2026-09-30 | 4 | 117 | 0 | 2 | 0 | 192 |
+| last180d | 2026-07-02 | 4 | 189 | 0 | 31 | 0 | 274 |
+| 360d | 2026-01-03 | 4 | 234 | 0 | 39 | 0 | 457 |
+| last720d | 2025-01-08 | 4 | 289 | 0 | 43 | 0 | 588 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for btrace lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:21:59Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:01:01Z._
